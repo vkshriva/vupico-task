@@ -1,4 +1,4 @@
-Brief: README with steps to build/run the Spring Boot project on macOS and note that `OPENAI_API_KEY` must be set in the environment.
+Brief: README with steps to build/run the Spring Boot project,  and note that `OPENAI_API_KEY` must be set in the environment.
 
 ```markdown
 # spring-ai-rag-service
@@ -8,7 +8,6 @@ Simple Spring Boot service to ingest documents and answer questions using OpenAI
 ## Prerequisites
 - Java JDK 17+ installed
 - Maven 3.6+
-- macOS (project tested on macOS)
 - An OpenAI API key
 
 ## Environment
